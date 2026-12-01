@@ -1,0 +1,9 @@
+@'
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.pem
+*.out
+'@ | Set-Content -LiteralPath ".gitignore" -Encoding UTF8
